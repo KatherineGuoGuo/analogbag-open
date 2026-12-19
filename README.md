@@ -80,6 +80,7 @@ Resources behind email gates are listed separately and clearly marked `📧 emai
 - **[Wonderful Things by Lydia — Bullet Journal Printables](https://wonderfulthingsbylydia.com/free-printables/)** — Bullet journal pages and trackers `📧 email required`
 - **[Passion Planner — Free Printables](https://passionplanner.com/pages/get-one-give-one)** — Free weekly/monthly planner PDFs
 - **[Habit Tracker Templates — printablesfree.com](https://printablesfree.com/habit-trackers/)** — Minimal habit grids
+- **[21-Day Coffee-to-Matcha Taper Kit](https://github.com/carrabre/coffee-to-matcha-21-day-taper)** — Printable 21-day caffeine taper habit tracker PDF & visual checklist PNG (CC-BY-4.0, direct GitHub download, no email gate)
 
 ---
 
