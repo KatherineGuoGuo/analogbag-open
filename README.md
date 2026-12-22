@@ -100,6 +100,7 @@ Resources behind email gates are listed separately and clearly marked `📧 emai
 - **[K5 Learning — Free Worksheets](https://www.k5learning.com/free-math-worksheets)** — Math + reading, grades K–5
 - **[Education.com — Free Worksheets](https://www.education.com/worksheets/)** — Mixed subjects, free tier `📧 email required`
 - **[Super Teacher Worksheets — Free Section](https://www.superteacherworksheets.com/free-worksheets.html)** — Limited free worksheets without subscription
+- **[DrawMini Drawing Worksheets](https://drawmini.com/worksheets/)** — 119 free step by step drawing worksheets, PDF, coloring page and color by number, no signup
 
 ---
 
